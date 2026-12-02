@@ -31,9 +31,17 @@
 <header class="hero">
     <div class="hero-overlay"></div>
     <div class="hero-content">
-        <h1 class="hero-full-title">Real-time Gaussian Head Animation<br>from Large-scale Reconstruction Prior</h1>
+        <span class="badge">ACCV 2026</span>
+        <h1 class="hero-full-title">GHARP: Real-time Gaussian Head Animation<br>from Large-scale Reconstruction Prior</h1>
         <p class="hero-affiliation">Apple</p>
-        <p class="hero-authors">Ali Benlalah, Sepehr Johari, Patricia Vitoria, Armin Kappeler, Artem Sevastopolsky, Alexander Jung, Gabriele Fanelli, Kevin Mader, Manuel Breitenstein, Claudia Plüss, Jan Rüegg, Simon Biland, Thomas Etterlin, Dmitry Kostiaev, Mathias Deschler, Brian Amberg, Sebastian Martin</p>
+        <p class="hero-authors">Ali Benlalah<sup class="author-note">*</sup>, Sepehr Johari<sup class="author-note">*</sup>, Patricia Vitoria<sup class="author-note">*</sup>, Armin Kappeler<sup class="author-note">*</sup>, Artem Sevastopolsky, Alexander Jung, Gabriele Fanelli, Kevin Mader, Manuel Breitenstein, Claudia Plüss, Jan Rüegg, Simon Biland, Thomas Etterlin, Dmitry Kostiaev, Mathias Deschler, Brian Amberg, Sebastian Martin</p>
+        <p class="author-footnote"><sup>*</sup>Equal contribution</p>
+        <div class="hero-buttons">
+            <a href="https://arxiv.org/abs/2610.10945" class="hero-btn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="9" y1="12" x2="15" y2="12"/><line x1="9" y1="16" x2="13" y2="16"/></svg>
+                Paper
+            </a>
+        </div>
     </div>
 </header>
 
@@ -297,7 +305,7 @@
     </div>
     <div class="citation-block">
         <button class="citation-copy-btn" id="copy-bibtex" aria-label="Copy BibTeX">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><rect x="4" y="4" width="11" height="11" rx="2"/></svg>
             Copy
         </button>
         <pre><code id="bibtex-code">@article{benlalah2026gharp,
@@ -321,7 +329,7 @@
 
 <!-- Scroll to top -->
 <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">
-    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"/></svg>
 </button>
 
 <script>
@@ -368,9 +376,9 @@ document.addEventListener('DOMContentLoaded', () => {
         copyBtn.addEventListener('click', () => {
             const code = document.getElementById('bibtex-code').textContent;
             navigator.clipboard.writeText(code).then(() => {
-                copyBtn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Copied!';
+                copyBtn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg> Copied!';
                 setTimeout(() => {
-                    copyBtn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> Copy';
+                    copyBtn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><rect x="4" y="4" width="11" height="11" rx="2"/></svg> Copy';
                 }, 2000);
             });
         });
